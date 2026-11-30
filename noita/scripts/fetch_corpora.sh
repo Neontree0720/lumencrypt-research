@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fetch crib corpora (run from repo root). Then: PYTHONPATH=scripts python3 scripts/corp.py
+# Fetch crib corpora (run from the noita/ folder). Then: PYTHONPATH=scripts python3 scripts/corp.py
 set -e
 mkdir -p corpora/src && cd corpora/src
 [ -d kalevalagpt ] || git clone --depth 1 https://github.com/ranzuh/kalevalagpt

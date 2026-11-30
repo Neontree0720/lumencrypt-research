@@ -632,6 +632,7 @@ east-1과 west-1은 25–28에서 달라졌다가 **29–32와 37–49에서 다
 ## 재현 방법
 
 ```bash
+cd noita                      # 모든 경로는 noita/ 기준
 pip install -r requirements.txt
 export PYTHONPATH=scripts
 mkdir -p out
