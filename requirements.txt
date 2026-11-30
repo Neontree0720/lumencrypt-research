@@ -1,0 +1,6 @@
+pillow
+numpy
+scipy
+wordfreq
+pyphen
+ortools
