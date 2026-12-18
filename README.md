@@ -10,7 +10,7 @@
 
 | 폴더 | 주제 | 상태 |
 |---|---|---|
-| [`noita/`](noita/) | 노이타(Noita) 눈 메시지 해독 (Noita eye messages) | 진행 중, 미해결 |
+| [`noita/`](noita/) | 노이타(Noita) 눈 메시지 해독 (Noita eye messages) | 커뮤니티가 해독 (2026-12-15 공개). 공개 해법과 우리 결론의 대조는 `noita/RESEARCH.md` §38 |
 
 각 폴더의 `RESEARCH.md`에 확정 사실, 기각된 가설, 수치 근거와 재현 방법이 정리돼 있습니다.
 
